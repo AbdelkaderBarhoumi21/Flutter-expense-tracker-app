@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "13559019058",
+    "project_id": "expense-trakcer-1460f",
+    "storage_bucket": "expense-trakcer-1460f.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:13559019058:android:568689095a3fe181d5ae2b",
+        "android_client_info": {
+          "package_name": "com.expense"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyARjEDLrEpNy27TpBcttBgFU9RL00vDBEg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
